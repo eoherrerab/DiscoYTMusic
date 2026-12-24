@@ -1,0 +1,115 @@
+# Español
+
+# ---------- Club: category, widget and song list ----------
+Loading = Cargando YouTube Music...
+Buffering = Almacenando en búfer...
+LoadingTracks = Cargando canciones...
+NoPlaylistSet = Configura una playlist en Opciones > YT Music
+Advertisement = Anuncio
+Reconnecting = Reconectando con YouTube Music ({0}/{1})...
+SigningIn = Inicia sesión en la ventana que se acaba de abrir. Se cierra sola cuando termines.
+NoInternet = Sin conexión a internet
+Retrying = Reintentando cada 5 segundos...
+OfflineFallbackTitle = Sin conexión a internet: suena la música del juego
+
+# ---------- Options: tab and rows ----------
+RowEnabled = Activado
+On = Sí
+Off = No
+HeaderPlaylist = Playlist / álbum
+RowLink = Enlace
+RowInfo = Info
+NameLabel = Nombre
+ArtistLabel = Artista
+AuthorLabel = Autor
+LinkPlaceholder = Pega el enlace de una playlist o álbum de music.youtube.com
+RefreshButton = Actualizar
+HeaderPlayer = Reproductor
+InstallButton = Instalar
+HeaderAccount = Cuenta
+RowAccount = Cuenta de YouTube Music
+SignInButton = Iniciar sesión
+SignOutButton = Cerrar sesión
+HeaderLog = Registro de actividad
+RowLogEnabled = Guardar un registro de lo que suena en YouTube Music (CSV)
+RowLogFolder = Carpeta
+RowOutputDevice = Dispositivo de salida
+NoOutputDevice = Ninguno
+SwitchingAudioDevice = Cambiando dispositivo de audio...
+AudioDeviceUnavailable = Dispositivo de audio no disponible
+TooltipSong = Canción: {0}
+TooltipArtist = Artista: {0}
+TooltipDuration = Duración: {0}
+ChangeFolderButton = Cambiar
+DefaultFolderButton = Por defecto
+LogDefaultFolder = {0} (por defecto)
+PickFolderTitle = Carpeta para el registro de actividad de YouTube Music
+
+# ---------- Options: link status ----------
+BadgeValid = Válido
+BadgeInvalid = No válido
+BadgeNoPlayable = Sin canciones reproducibles
+BadgeOffline = Sin conexión
+LastSuccessfulCheck = (última comprobación exitosa: {0})
+BadgeChecking = Comprobando...
+NameUnknownYet = El nombre aparece cuando se comprueba el enlace.
+PlaylistNotFound = Esta playlist o álbum no existe, o es privado.
+PlaylistNotFoundSignIn = Esta playlist o álbum no existe, o es privado (inicia sesión abajo si es tuyo).
+CheckFailed = No se pudo comprobar el enlace ahora. Verifica que el reproductor de abajo funcione.
+NoInternetCheck = Sin conexión a internet. No se pudo comprobar el enlace.
+Refreshed = Actualizado: la lista ya coincide con la playlist (canciones añadidas y quitadas). La reproducción se pone al día desde la siguiente canción.
+CheckedOk = Comprobado: la playlist está disponible.
+SavedLoadsLater = Guardado. Se cargará cuando elijas YT MUSIC en la lista de canciones de tu club.
+
+# ---------- Options: other states and messages ----------
+WebView2Installed = Instalado
+WebView2InstalledNote = (versión {0}, Windows lo mantiene actualizado)
+WebView2NotInstalled = No instalado
+WebView2NotInstalledNote = (necesario para reproducir YouTube Music)
+InstallStarted = Instalando WebView2... Cuando termine, vuelve a elegir YT MUSIC.
+InstallerMissing = Abriendo la página oficial de descarga de WebView2 en tu navegador.
+AccountUnknown = Aún sin comprobar
+AccountChecking = Comprobando...
+AccountWaiting = Esperando a que inicies sesión...
+AccountLastChecked = (última comprobación: {0})
+AccountSignedIn = Sesión iniciada
+AccountSignedOut = Sin sesión
+AccountSignedOutNote = (solo playlists públicas, con anuncios)
+SignedOut = Sesión cerrada.
+FolderNotWritable = No se puede escribir en esa carpeta. Elige otra.
+ResetDone = Ajustes de YT Music restablecidos: desactivado, sin playlist, sin sesión.
+PausedOffline = Sin conexión a internet. Suena la música del juego hasta que vuelva.
+OfflineBackAvailable = Sin conexión a internet. YT MUSIC se habilitará cuando vuelva.
+
+# ---------- Link validation ----------
+UrlEmpty = Pega el enlace de una playlist o álbum de YouTube Music.
+UrlNotALink = Eso no parece un enlace.
+UrlNotYouTube = Solo se admiten enlaces de YouTube / YouTube Music.
+UrlIsSong = Es una sola canción, no una playlist. Usa el enlace de una playlist o álbum.
+UrlNoPlaylist = Ese enlace no lleva a una playlist ni a un álbum.
+UrlIsMix = Los mixes automáticos aún no son compatibles. Usa una playlist o álbum.
+UrlUnsupportedList = Este tipo de lista aún no es compatible. Usa una playlist o álbum.
+
+# ---------- Why the mod stopped or turned itself off ----------
+TurnedOff = desactivado
+NoInternetReason = sin conexión a internet
+StartFailed = YouTube Music no pudo iniciarse: {0}
+LostConnection = Se perdió la conexión con el reproductor: {0}
+DiagOptional = YouTube Music cambió: {0} no disponible. Lo demás funciona.
+FellBack = YouTube Music se detuvo: {0}
+CookieConsentBlocked = YouTube pidió aceptar o rechazar las cookies y no se pudo responder. Elige YT MUSIC para intentarlo de nuevo
+IncompatibleGame = Disco YT Music {0} no es compatible con esta versión del juego ({1}), probablemente por una actualización del juego.\nEl mod está desactivado y el juego funciona como siempre. Busca una versión más reciente del mod.
+IncompatibleOk = Aceptar
+StatePaused = En pausa
+ShortNoPlayable = Ninguna canción se puede reproducir. Se reactiva al abrir el juego si cambia.
+ShortUnavailable = La playlist no está disponible. Se reactiva al abrir el juego si vuelve.
+ShortKeptClosing = El reproductor se cerró varias veces. Actívalo para reintentar.
+ShortDiag = YouTube Music cambió y faltan controles: {0}. Busca una versión nueva del mod.
+OffAuto = Se desactivó solo
+NoPlayableReason = Ninguna canción de la playlist se puede reproducir (bloqueada en tu región, eliminada o privada).
+NoPlayableSongs = Ninguna de sus canciones se puede reproducir
+PlaylistDidNotLoad = YouTube Music no cargó la playlist. Puede ser privada o ya no existir.
+PlaylistUnavailableReason = La playlist o álbum no está disponible (puede ser privado o ya no existir).
+BrowserKeptClosing = El reproductor de YouTube Music se cerró varias veces seguidas.
+DiagMissing = YouTube Music cambió su página y el mod no puede controlarla (falta: {0}).
+WebView2Missing = Microsoft Edge WebView2 Runtime no está instalado (Opciones > YT Music > Instalar).

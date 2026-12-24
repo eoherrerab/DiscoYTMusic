@@ -1,0 +1,115 @@
+# Русский
+
+# ---------- Club: category, widget and song list ----------
+Loading = Загрузка YouTube Music...
+Buffering = Буферизация...
+LoadingTracks = Загрузка треков...
+NoPlaylistSet = Укажите плейлист в Настройки > YT Music
+Advertisement = Реклама
+Reconnecting = Повторное подключение к YouTube Music ({0}/{1})...
+SigningIn = Войдите в аккаунт в только что открывшемся окне. Оно закроется само, когда вы закончите.
+NoInternet = Нет подключения к интернету
+Retrying = Повтор каждые 5 секунд...
+OfflineFallbackTitle = Нет подключения к интернету: играет музыка игры
+
+# ---------- Options: tab and rows ----------
+RowEnabled = Включено
+On = Вкл.
+Off = Выкл.
+HeaderPlaylist = Плейлист / альбом
+RowLink = Ссылка
+RowInfo = Инфо
+NameLabel = Название
+ArtistLabel = Исполнитель
+AuthorLabel = Автор
+LinkPlaceholder = Вставьте ссылку на плейлист или альбом с music.youtube.com
+RefreshButton = Обновить
+HeaderPlayer = Плеер
+InstallButton = Установить
+HeaderAccount = Аккаунт
+RowAccount = Аккаунт YouTube Music
+SignInButton = Войти
+SignOutButton = Выйти
+HeaderLog = Журнал активности
+RowLogEnabled = Сохранять журнал воспроизведения YouTube Music (CSV)
+RowLogFolder = Папка
+RowOutputDevice = Устройство вывода
+NoOutputDevice = Нет
+SwitchingAudioDevice = Смена аудиоустройства...
+AudioDeviceUnavailable = Аудиоустройство недоступно
+TooltipSong = Трек: {0}
+TooltipArtist = Исполнитель: {0}
+TooltipDuration = Длительность: {0}
+ChangeFolderButton = Изменить
+DefaultFolderButton = По умолчанию
+LogDefaultFolder = {0} (по умолчанию)
+PickFolderTitle = Папка для журнала активности YouTube Music
+
+# ---------- Options: link status ----------
+BadgeValid = Верно
+BadgeInvalid = Неверно
+BadgeNoPlayable = Нет доступных треков
+BadgeOffline = Нет подключения
+LastSuccessfulCheck = (последняя успешная проверка: {0})
+BadgeChecking = Проверка...
+NameUnknownYet = Название появится после проверки ссылки.
+PlaylistNotFound = Этот плейлист или альбом не существует или закрыт.
+PlaylistNotFoundSignIn = Этот плейлист или альбом не существует или закрыт (войдите ниже, если он ваш).
+CheckFailed = Сейчас не удаётся проверить ссылку. Убедитесь, что плеер ниже работает.
+NoInternetCheck = Нет подключения к интернету. Ссылку проверить не удалось.
+Refreshed = Обновлено: список совпадает с плейлистом (добавленные и удалённые треки). Воспроизведение подстроится со следующего трека.
+CheckedOk = Проверено: плейлист доступен.
+SavedLoadsLater = Сохранено. Плейлист загрузится, когда вы выберете YT MUSIC в списке треков клуба.
+
+# ---------- Options: other states and messages ----------
+WebView2Installed = Установлен
+WebView2InstalledNote = (версия {0}, обновляется Windows)
+WebView2NotInstalled = Не установлен
+WebView2NotInstalledNote = (нужен для YouTube Music)
+InstallStarted = Установка WebView2... Когда она завершится, снова выберите YT MUSIC.
+InstallerMissing = Открываю официальную страницу загрузки WebView2 в браузере.
+AccountUnknown = Ещё не проверено
+AccountChecking = Проверка...
+AccountWaiting = Ожидание входа...
+AccountLastChecked = (последняя проверка: {0})
+AccountSignedIn = Вход выполнен
+AccountSignedOut = Вход не выполнен
+AccountSignedOutNote = (только открытые плейлисты, с рекламой)
+SignedOut = Вы вышли из аккаунта.
+FolderNotWritable = В эту папку нельзя записывать. Выберите другую.
+ResetDone = Настройки YT Music сброшены: выключено, плейлиста нет, выход из аккаунта.
+PausedOffline = Нет интернета. Играет музыка из игры, пока он не вернётся.
+OfflineBackAvailable = Нет интернета. YT MUSIC можно будет выбрать, когда он вернётся.
+
+# ---------- Link validation ----------
+UrlEmpty = Вставьте ссылку на плейлист или альбом YouTube Music.
+UrlNotALink = Это не похоже на ссылку.
+UrlNotYouTube = Поддерживаются только ссылки YouTube / YouTube Music.
+UrlIsSong = Это отдельный трек, а не плейлист. Используйте ссылку на плейлист или альбом.
+UrlNoPlaylist = Эта ссылка не ведёт на плейлист или альбом.
+UrlIsMix = Автоматические миксы пока не поддерживаются. Используйте плейлист или альбом.
+UrlUnsupportedList = Такой тип списка пока не поддерживается. Используйте плейлист или альбом.
+
+# ---------- Why the mod stopped or turned itself off ----------
+TurnedOff = выключено
+NoInternetReason = нет подключения к интернету
+StartFailed = Не удалось запустить YouTube Music: {0}
+LostConnection = Потеряна связь с плеером: {0}
+DiagOptional = YouTube Music изменился: {0} недоступно. Остальное работает.
+FellBack = YouTube Music остановлен: {0}
+CookieConsentBlocked = YouTube попросил принять или отклонить файлы cookie, и ответить не удалось. Выберите YT MUSIC, чтобы попробовать снова
+IncompatibleGame = Disco YT Music {0} несовместим с этой версией игры ({1}), вероятно, после обновления игры.\nМод отключён, игра работает как обычно. Поищите более новую версию мода.
+IncompatibleOk = ОК
+StatePaused = Пауза
+ShortNoPlayable = Ни один трек нельзя воспроизвести. Включится при запуске игры, если это изменится.
+ShortUnavailable = Плейлист недоступен. Включится при запуске игры, если он вернётся.
+ShortKeptClosing = Плеер несколько раз закрылся. Включите, чтобы попробовать снова.
+ShortDiag = YouTube Music изменился, нет: {0}. Поищите более новую версию мода.
+OffAuto = Отключился сам
+NoPlayableReason = Ни один трек плейлиста нельзя воспроизвести (заблокирован в вашем регионе, удалён или скрыт).
+NoPlayableSongs = Ни один трек нельзя воспроизвести
+PlaylistDidNotLoad = YouTube Music не загрузил плейлист. Возможно, он закрыт или больше не существует.
+PlaylistUnavailableReason = Плейлист или альбом недоступен (возможно, закрыт или удалён).
+BrowserKeptClosing = Плеер YouTube Music закрылся несколько раз подряд.
+DiagMissing = YouTube Music изменил свою страницу, и мод не может ею управлять (нет: {0}).
+WebView2Missing = Microsoft Edge WebView2 Runtime не установлен (Настройки > YT Music > Установить).

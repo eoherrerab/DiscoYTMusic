@@ -1,0 +1,55 @@
+name: Bug report / Reporte de error
+description: Something does not work as it should. / Algo no funciona como debería.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! You can write in English or Spanish. / ¡Gracias por reportar! Puedes escribir en inglés o en español.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Mod version / Versión del mod
+      description: Options > YT Music, or the first lines of BepInEx/LogOutput.log. / Opciones > YT Music, o las primeras líneas de BepInEx/LogOutput.log.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: game-version
+    attributes:
+      label: Game version / Versión del juego
+      description: In BepInEx/LogOutput.log, the line "Game version ...". / En BepInEx/LogOutput.log, la línea "Game version ...".
+      placeholder: "0.95"
+    validations:
+      required: true
+  - type: dropdown
+    id: account
+    attributes:
+      label: YouTube Music account / Cuenta de YouTube Music
+      options:
+        - Premium
+        - Free account / Cuenta gratuita
+        - Not signed in / Sin sesión
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened / Qué pasó
+      description: What you did, what you expected and what happened instead. / Qué hiciste, qué esperabas y qué pasó en cambio.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Attach BepInEx/LogOutput.log from right after the problem (it is rewritten each time the game starts). Drag the file here.
+        Adjunta BepInEx/LogOutput.log justo después del problema (se reescribe cada vez que se abre el juego). Arrastra el archivo aquí.
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else / Algo más
+      description: Screenshots, videos, other mods installed... / Capturas, videos, otros mods instalados...

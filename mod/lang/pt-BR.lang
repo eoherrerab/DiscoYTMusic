@@ -1,0 +1,115 @@
+# Português (Brasil)
+
+# ---------- Club: category, widget and song list ----------
+Loading = Carregando o YouTube Music...
+Buffering = Armazenando em buffer...
+LoadingTracks = Carregando músicas...
+NoPlaylistSet = Defina uma playlist em Opções > YT Music
+Advertisement = Anúncio
+Reconnecting = Reconectando ao YouTube Music ({0}/{1})...
+SigningIn = Faça login na janela que acabou de abrir. Ela fecha sozinha quando você terminar.
+NoInternet = Sem conexão com a internet
+Retrying = Tentando de novo a cada 5 segundos...
+OfflineFallbackTitle = Sem conexão com a internet: tocando a música do jogo
+
+# ---------- Options: tab and rows ----------
+RowEnabled = Ativado
+On = Sim
+Off = Não
+HeaderPlaylist = Playlist / álbum
+RowLink = Link
+RowInfo = Info
+NameLabel = Nome
+ArtistLabel = Artista
+AuthorLabel = Autor
+LinkPlaceholder = Cole o link de uma playlist ou álbum do music.youtube.com
+RefreshButton = Atualizar
+HeaderPlayer = Player
+InstallButton = Instalar
+HeaderAccount = Conta
+RowAccount = Conta do YouTube Music
+SignInButton = Fazer login
+SignOutButton = Sair
+HeaderLog = Registro de atividade
+RowLogEnabled = Salvar um registro do que toca no YouTube Music (CSV)
+RowLogFolder = Pasta
+RowOutputDevice = Dispositivo de saída
+NoOutputDevice = Nenhum
+SwitchingAudioDevice = Trocando dispositivo de áudio...
+AudioDeviceUnavailable = Dispositivo de áudio indisponível
+TooltipSong = Música: {0}
+TooltipArtist = Artista: {0}
+TooltipDuration = Duração: {0}
+ChangeFolderButton = Alterar
+DefaultFolderButton = Padrão
+LogDefaultFolder = {0} (padrão)
+PickFolderTitle = Pasta para o registro de atividade do YouTube Music
+
+# ---------- Options: link status ----------
+BadgeValid = Válido
+BadgeInvalid = Inválido
+BadgeNoPlayable = Nenhuma música reproduzível
+BadgeOffline = Sem conexão
+LastSuccessfulCheck = (última verificação bem-sucedida: {0})
+BadgeChecking = Verificando...
+NameUnknownYet = O nome aparece depois que o link é verificado.
+PlaylistNotFound = Esta playlist ou álbum não existe, ou é privado.
+PlaylistNotFoundSignIn = Esta playlist ou álbum não existe, ou é privado (faça login abaixo se for seu).
+CheckFailed = Não foi possível verificar o link agora. Confira se o player abaixo funciona.
+NoInternetCheck = Sem conexão com a internet. Não foi possível verificar o link.
+Refreshed = Atualizado: a lista agora corresponde à playlist (músicas adicionadas e removidas). A reprodução acompanha a partir da próxima música.
+CheckedOk = Verificado: a playlist está disponível.
+SavedLoadsLater = Salvo. Ela será carregada quando você escolher YT MUSIC na lista de músicas do seu clube.
+
+# ---------- Options: other states and messages ----------
+WebView2Installed = Instalado
+WebView2InstalledNote = (versão {0}, mantido atualizado pelo Windows)
+WebView2NotInstalled = Não instalado
+WebView2NotInstalledNote = (necessário para tocar o YouTube Music)
+InstallStarted = Instalando o WebView2... Quando terminar, escolha YT MUSIC de novo.
+InstallerMissing = Abrindo a página oficial de download do WebView2 no seu navegador.
+AccountUnknown = Ainda não verificado
+AccountChecking = Verificando...
+AccountWaiting = Aguardando você fazer login...
+AccountLastChecked = (última verificação: {0})
+AccountSignedIn = Conectado
+AccountSignedOut = Não conectado
+AccountSignedOutNote = (só playlists públicas, com anúncios)
+SignedOut = Você saiu da conta.
+FolderNotWritable = Não é possível gravar nessa pasta. Escolha outra.
+ResetDone = Configurações do YT Music redefinidas: desativado, sem playlist, sem login.
+PausedOffline = Sem conexão com a internet. Toca a música do jogo até ela voltar.
+OfflineBackAvailable = Sem conexão com a internet. YT MUSIC poderá ser escolhido quando ela voltar.
+
+# ---------- Link validation ----------
+UrlEmpty = Cole o link de uma playlist ou álbum do YouTube Music.
+UrlNotALink = Isso não parece um link.
+UrlNotYouTube = Só são aceitos links do YouTube / YouTube Music.
+UrlIsSong = É uma única música, não uma playlist. Use o link de uma playlist ou álbum.
+UrlNoPlaylist = Esse link não leva a uma playlist nem a um álbum.
+UrlIsMix = Mixes automáticos ainda não são compatíveis. Use uma playlist ou álbum.
+UrlUnsupportedList = Esse tipo de lista ainda não é compatível. Use uma playlist ou álbum.
+
+# ---------- Why the mod stopped or turned itself off ----------
+TurnedOff = desativado
+NoInternetReason = sem conexão com a internet
+StartFailed = Não foi possível iniciar o YouTube Music: {0}
+LostConnection = A conexão com o player foi perdida: {0}
+DiagOptional = O YouTube Music mudou: {0} indisponível. O resto funciona.
+FellBack = O YouTube Music parou: {0}
+CookieConsentBlocked = O YouTube pediu para aceitar ou recusar os cookies e não foi possível responder. Escolha YT MUSIC para tentar de novo
+IncompatibleGame = Disco YT Music {0} não é compatível com esta versão do jogo ({1}), provavelmente após uma atualização do jogo.\nO mod está desativado e o jogo funciona normalmente. Procure uma versão mais recente do mod.
+IncompatibleOk = OK
+StatePaused = Pausado
+ShortNoPlayable = Nenhuma música pode ser reproduzida. Volta ao abrir o jogo se isso mudar.
+ShortUnavailable = A playlist não está disponível. Volta ao abrir o jogo se ela voltar.
+ShortKeptClosing = O player fechou várias vezes. Ative para tentar de novo.
+ShortDiag = O YouTube Music mudou, falta: {0}. Procure uma versão mais recente do mod.
+OffAuto = Desativou-se sozinho
+NoPlayableReason = Nenhuma música da playlist pode ser reproduzida (bloqueada na sua região, removida ou privada).
+NoPlayableSongs = Nenhuma das músicas pode ser reproduzida
+PlaylistDidNotLoad = O YouTube Music não carregou a playlist. Ela pode ser privada ou não existir mais.
+PlaylistUnavailableReason = A playlist ou álbum não está disponível (pode ser privado ou não existir mais).
+BrowserKeptClosing = O player do YouTube Music foi fechado várias vezes seguidas.
+DiagMissing = O YouTube Music mudou sua página e o mod não consegue controlá-la (falta: {0}).
+WebView2Missing = O Microsoft Edge WebView2 Runtime não está instalado (Opções > YT Music > Instalar).

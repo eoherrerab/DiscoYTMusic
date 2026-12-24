@@ -1,0 +1,11 @@
+name: Idea / Sugerencia
+description: Something the mod could do. / Algo que el mod podría hacer.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea / La idea
+      description: What you would like and why. / Qué te gustaría y para qué.
+    validations:
+      required: true

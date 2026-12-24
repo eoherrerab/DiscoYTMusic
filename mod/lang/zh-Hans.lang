@@ -1,0 +1,115 @@
+# 简体中文
+
+# ---------- Club: category, widget and song list ----------
+Loading = 正在加载 YouTube Music...
+Buffering = 正在缓冲...
+LoadingTracks = 正在加载歌曲...
+NoPlaylistSet = 请在 选项 > YT Music 中设置播放列表
+Advertisement = 广告
+Reconnecting = 正在重新连接 YouTube Music ({0}/{1})...
+SigningIn = 请在刚打开的窗口中登录。完成后窗口会自动关闭。
+NoInternet = 没有网络连接
+Retrying = 每 5 秒重试一次...
+OfflineFallbackTitle = 没有网络连接：正在播放游戏音乐
+
+# ---------- Options: tab and rows ----------
+RowEnabled = 启用
+On = 开
+Off = 关
+HeaderPlaylist = 播放列表 / 专辑
+RowLink = 链接
+RowInfo = 信息
+NameLabel = 名称
+ArtistLabel = 艺人
+AuthorLabel = 创建者
+LinkPlaceholder = 粘贴 music.youtube.com 的播放列表或专辑链接
+RefreshButton = 刷新
+HeaderPlayer = 播放器
+InstallButton = 安装
+HeaderAccount = 账号
+RowAccount = YouTube Music 账号
+SignInButton = 登录
+SignOutButton = 退出登录
+HeaderLog = 活动记录
+RowLogEnabled = 保存 YouTube Music 播放记录 (CSV)
+RowLogFolder = 文件夹
+RowOutputDevice = 输出设备
+NoOutputDevice = 无
+SwitchingAudioDevice = 正在切换音频设备...
+AudioDeviceUnavailable = 音频设备不可用
+TooltipSong = 歌曲：{0}
+TooltipArtist = 艺人：{0}
+TooltipDuration = 时长：{0}
+ChangeFolderButton = 更改
+DefaultFolderButton = 默认
+LogDefaultFolder = {0}（默认）
+PickFolderTitle = YouTube Music 活动记录的文件夹
+
+# ---------- Options: link status ----------
+BadgeValid = 有效
+BadgeInvalid = 无效
+BadgeNoPlayable = 没有可播放的歌曲
+BadgeOffline = 无连接
+LastSuccessfulCheck = （上次成功检查：{0}）
+BadgeChecking = 正在检查...
+NameUnknownYet = 链接检查后会显示名称。
+PlaylistNotFound = 此播放列表或专辑不存在，或为私享。
+PlaylistNotFoundSignIn = 此播放列表或专辑不存在，或为私享（如果是你的，请在下方登录）。
+CheckFailed = 暂时无法检查链接。请确认下方的播放器可以正常工作。
+NoInternetCheck = 没有网络连接，无法检查链接。
+Refreshed = 已刷新：列表已与播放列表一致（新增和移除的歌曲）。播放将从下一首歌开始同步。
+CheckedOk = 已检查：播放列表可用。
+SavedLoadsLater = 已保存。在俱乐部的歌曲列表中选择 YT MUSIC 时会加载。
+
+# ---------- Options: other states and messages ----------
+WebView2Installed = 已安装
+WebView2InstalledNote = （版本 {0}，由 Windows 保持更新）
+WebView2NotInstalled = 未安装
+WebView2NotInstalledNote = （播放 YouTube Music 所必需）
+InstallStarted = 正在安装 WebView2... 完成后请再次选择 YT MUSIC。
+InstallerMissing = 正在浏览器中打开 WebView2 官方下载页面。
+AccountUnknown = 尚未检查
+AccountChecking = 正在检查...
+AccountWaiting = 正在等待你登录...
+AccountLastChecked = （上次检查：{0}）
+AccountSignedIn = 已登录
+AccountSignedOut = 未登录
+AccountSignedOutNote = （仅限公开播放列表，含广告）
+SignedOut = 已退出登录。
+FolderNotWritable = 无法写入该文件夹，请选择其他文件夹。
+ResetDone = YT Music 设置已重置：已关闭、无播放列表、已退出登录。
+PausedOffline = 无网络连接。在恢复前播放游戏音乐。
+OfflineBackAvailable = 无网络连接。恢复后即可再次选择 YT MUSIC。
+
+# ---------- Link validation ----------
+UrlEmpty = 请粘贴 YouTube Music 的播放列表或专辑链接。
+UrlNotALink = 这看起来不像链接。
+UrlNotYouTube = 仅支持 YouTube / YouTube Music 链接。
+UrlIsSong = 这是单首歌曲，不是播放列表。请使用播放列表或专辑链接。
+UrlNoPlaylist = 该链接不指向播放列表或专辑。
+UrlIsMix = 暂不支持自动合辑。请使用播放列表或专辑。
+UrlUnsupportedList = 暂不支持此类列表。请使用播放列表或专辑。
+
+# ---------- Why the mod stopped or turned itself off ----------
+TurnedOff = 已关闭
+NoInternetReason = 没有网络连接
+StartFailed = YouTube Music 无法启动：{0}
+LostConnection = 与播放器的连接已断开：{0}
+DiagOptional = YouTube Music 已变更：{0} 不可用。其他功能正常。
+FellBack = YouTube Music 已停止：{0}
+CookieConsentBlocked = YouTube 要求接受或拒绝 Cookie，但无法自动回应。请选择 YT MUSIC 重试
+IncompatibleGame = Disco YT Music {0} 与此游戏版本（{1}）不兼容，可能是因为游戏更新。\n模组已关闭，游戏照常运行。请查看是否有更新版本的模组。
+IncompatibleOk = 确定
+StatePaused = 已暂停
+ShortNoPlayable = 没有可播放的歌曲。如有变化，游戏启动时会重新开启。
+ShortUnavailable = 播放列表不可用。若恢复，游戏启动时会重新开启。
+ShortKeptClosing = 播放器多次关闭。开启即可重试。
+ShortDiag = YouTube Music 已变更，缺少：{0}。请查看是否有更新版本的模组。
+OffAuto = 已自动关闭
+NoPlayableReason = 播放列表中的歌曲都无法播放（在你的地区被屏蔽、已删除或为私享）。
+NoPlayableSongs = 没有可播放的歌曲
+PlaylistDidNotLoad = YouTube Music 未能加载该播放列表。它可能是私享的或已不存在。
+PlaylistUnavailableReason = 播放列表或专辑不可用（可能是私享的或已不存在）。
+BrowserKeptClosing = YouTube Music 播放器连续多次被关闭。
+DiagMissing = YouTube Music 更改了页面，模组无法控制它（缺少：{0}）。
+WebView2Missing = 未安装 Microsoft Edge WebView2 Runtime（选项 > YT Music > 安装）。

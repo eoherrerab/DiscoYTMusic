@@ -1,0 +1,115 @@
+# 한국어
+
+# ---------- Club: category, widget and song list ----------
+Loading = YouTube Music 불러오는 중...
+Buffering = 버퍼링 중...
+LoadingTracks = 곡 불러오는 중...
+NoPlaylistSet = 옵션 > YT Music에서 재생목록을 설정하세요
+Advertisement = 광고
+Reconnecting = YouTube Music에 다시 연결 중 ({0}/{1})...
+SigningIn = 방금 열린 창에서 로그인하세요. 완료되면 자동으로 닫힙니다.
+NoInternet = 인터넷 연결 없음
+Retrying = 5초마다 다시 시도 중...
+OfflineFallbackTitle = 인터넷 연결 없음: 게임 음악 재생 중
+
+# ---------- Options: tab and rows ----------
+RowEnabled = 사용
+On = 켜기
+Off = 끄기
+HeaderPlaylist = 재생목록 / 앨범
+RowLink = 링크
+RowInfo = 정보
+NameLabel = 이름
+ArtistLabel = 아티스트
+AuthorLabel = 만든 사람
+LinkPlaceholder = music.youtube.com 재생목록 또는 앨범 링크를 붙여넣으세요
+RefreshButton = 새로고침
+HeaderPlayer = 플레이어
+InstallButton = 설치
+HeaderAccount = 계정
+RowAccount = YouTube Music 계정
+SignInButton = 로그인
+SignOutButton = 로그아웃
+HeaderLog = 활동 기록
+RowLogEnabled = YouTube Music 재생 기록 저장 (CSV)
+RowLogFolder = 폴더
+RowOutputDevice = 출력 장치
+NoOutputDevice = 없음
+SwitchingAudioDevice = 오디오 장치 전환 중...
+AudioDeviceUnavailable = 오디오 장치를 사용할 수 없음
+TooltipSong = 곡: {0}
+TooltipArtist = 아티스트: {0}
+TooltipDuration = 재생 시간: {0}
+ChangeFolderButton = 변경
+DefaultFolderButton = 기본값
+LogDefaultFolder = {0} (기본값)
+PickFolderTitle = YouTube Music 활동 기록 폴더
+
+# ---------- Options: link status ----------
+BadgeValid = 유효
+BadgeInvalid = 유효하지 않음
+BadgeNoPlayable = 재생 가능한 곡 없음
+BadgeOffline = 연결 없음
+LastSuccessfulCheck = (마지막 성공 확인: {0})
+BadgeChecking = 확인 중...
+NameUnknownYet = 링크를 확인하면 이름이 표시됩니다.
+PlaylistNotFound = 이 재생목록 또는 앨범이 없거나 비공개입니다.
+PlaylistNotFoundSignIn = 이 재생목록 또는 앨범이 없거나 비공개입니다 (본인 것이라면 아래에서 로그인하세요).
+CheckFailed = 지금은 링크를 확인할 수 없습니다. 아래 플레이어가 작동하는지 확인하세요.
+NoInternetCheck = 인터넷 연결 없음. 링크를 확인하지 못했습니다.
+Refreshed = 새로고침됨: 목록이 재생목록과 일치합니다 (추가·삭제된 곡). 재생은 다음 곡부터 반영됩니다.
+CheckedOk = 확인됨: 재생목록을 사용할 수 있습니다.
+SavedLoadsLater = 저장되었습니다. 클럽 곡 목록에서 YT MUSIC을 선택하면 불러옵니다.
+
+# ---------- Options: other states and messages ----------
+WebView2Installed = 설치됨
+WebView2InstalledNote = (버전 {0}, Windows가 최신 상태로 유지)
+WebView2NotInstalled = 설치되지 않음
+WebView2NotInstalledNote = (YouTube Music 재생에 필요)
+InstallStarted = WebView2 설치 중... 완료되면 YT MUSIC을 다시 선택하세요.
+InstallerMissing = 브라우저에서 WebView2 공식 다운로드 페이지를 여는 중입니다.
+AccountUnknown = 아직 확인 안 됨
+AccountChecking = 확인 중...
+AccountWaiting = 로그인을 기다리는 중...
+AccountLastChecked = (마지막 확인: {0})
+AccountSignedIn = 로그인됨
+AccountSignedOut = 로그인 안 됨
+AccountSignedOutNote = (공개 재생목록만, 광고 포함)
+SignedOut = 로그아웃했습니다.
+FolderNotWritable = 그 폴더에는 쓸 수 없습니다. 다른 폴더를 선택하세요.
+ResetDone = YT Music 설정 초기화: 꺼짐, 재생목록 없음, 로그아웃.
+PausedOffline = 인터넷 연결 없음. 돌아올 때까지 게임 음악이 재생됩니다.
+OfflineBackAvailable = 인터넷 연결 없음. 돌아오면 YT MUSIC을 선택할 수 있습니다.
+
+# ---------- Link validation ----------
+UrlEmpty = YouTube Music 재생목록 또는 앨범 링크를 붙여넣으세요.
+UrlNotALink = 링크가 아닌 것 같습니다.
+UrlNotYouTube = YouTube / YouTube Music 링크만 지원됩니다.
+UrlIsSong = 재생목록이 아니라 한 곡입니다. 재생목록 또는 앨범 링크를 사용하세요.
+UrlNoPlaylist = 이 링크는 재생목록이나 앨범이 아닙니다.
+UrlIsMix = 자동 믹스는 아직 지원되지 않습니다. 재생목록 또는 앨범을 사용하세요.
+UrlUnsupportedList = 이 종류의 목록은 아직 지원되지 않습니다. 재생목록 또는 앨범을 사용하세요.
+
+# ---------- Why the mod stopped or turned itself off ----------
+TurnedOff = 꺼짐
+NoInternetReason = 인터넷 연결 없음
+StartFailed = YouTube Music을 시작하지 못했습니다: {0}
+LostConnection = 플레이어와의 연결이 끊겼습니다: {0}
+DiagOptional = YouTube Music이 변경됨: {0} 사용할 수 없음. 나머지는 작동합니다.
+FellBack = YouTube Music이 중지되었습니다: {0}
+CookieConsentBlocked = YouTube에서 쿠키 수락 또는 거부를 요청했지만 응답하지 못했습니다. 다시 시도하려면 YT MUSIC을 선택하세요
+IncompatibleGame = Disco YT Music {0}은(는) 이 버전의 게임({1})과 호환되지 않습니다. 게임 업데이트 때문일 수 있습니다.\n모드는 꺼져 있으며 게임은 평소처럼 작동합니다. 모드의 최신 버전을 확인하세요.
+IncompatibleOk = 확인
+StatePaused = 일시 중지됨
+ShortNoPlayable = 재생 가능한 곡이 없습니다. 바뀌면 게임 시작 시 다시 켜집니다.
+ShortUnavailable = 재생목록을 사용할 수 없습니다. 돌아오면 게임 시작 시 다시 켜집니다.
+ShortKeptClosing = 플레이어가 여러 번 닫혔습니다. 켜서 다시 시도하세요.
+ShortDiag = YouTube Music이 변경됨, 없음: {0}. 모드의 최신 버전을 확인하세요.
+OffAuto = 자동으로 꺼졌습니다
+NoPlayableReason = 재생목록의 어떤 곡도 재생할 수 없습니다(지역 차단, 삭제 또는 비공개).
+NoPlayableSongs = 재생할 수 있는 곡이 없습니다
+PlaylistDidNotLoad = YouTube Music이 재생목록을 불러오지 않았습니다. 비공개이거나 더 이상 없을 수 있습니다.
+PlaylistUnavailableReason = 재생목록 또는 앨범을 사용할 수 없습니다 (비공개이거나 더 이상 없을 수 있음).
+BrowserKeptClosing = YouTube Music 플레이어가 여러 번 연속으로 닫혔습니다.
+DiagMissing = YouTube Music 페이지가 변경되어 모드가 제어할 수 없습니다(없음: {0}).
+WebView2Missing = Microsoft Edge WebView2 Runtime이 설치되지 않았습니다 (옵션 > YT Music > 설치).

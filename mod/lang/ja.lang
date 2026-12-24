@@ -1,0 +1,115 @@
+# 日本語
+
+# ---------- Club: category, widget and song list ----------
+Loading = YouTube Music を読み込み中...
+Buffering = バッファリング中...
+LoadingTracks = 曲を読み込み中...
+NoPlaylistSet = オプション > YT Music でプレイリストを設定してください
+Advertisement = 広告
+Reconnecting = YouTube Music に再接続中 ({0}/{1})...
+SigningIn = 開いたウィンドウでログインしてください。終わると自動で閉じます。
+NoInternet = インターネットに接続されていません
+Retrying = 5 秒ごとに再試行中...
+OfflineFallbackTitle = インターネットに接続されていません: ゲームの音楽を再生中
+
+# ---------- Options: tab and rows ----------
+RowEnabled = 有効
+On = オン
+Off = オフ
+HeaderPlaylist = プレイリスト / アルバム
+RowLink = リンク
+RowInfo = 情報
+NameLabel = 名前
+ArtistLabel = アーティスト
+AuthorLabel = 作成者
+LinkPlaceholder = music.youtube.com のプレイリストまたはアルバムのリンクを貼り付け
+RefreshButton = 更新
+HeaderPlayer = プレーヤー
+InstallButton = インストール
+HeaderAccount = アカウント
+RowAccount = YouTube Music アカウント
+SignInButton = ログイン
+SignOutButton = ログアウト
+HeaderLog = アクティビティログ
+RowLogEnabled = YouTube Music の再生内容をログに保存 (CSV)
+RowLogFolder = フォルダー
+RowOutputDevice = 出力デバイス
+NoOutputDevice = なし
+SwitchingAudioDevice = オーディオデバイスを切り替え中...
+AudioDeviceUnavailable = オーディオデバイスを使用できません
+TooltipSong = 曲: {0}
+TooltipArtist = アーティスト: {0}
+TooltipDuration = 長さ: {0}
+ChangeFolderButton = 変更
+DefaultFolderButton = 既定
+LogDefaultFolder = {0} (既定)
+PickFolderTitle = YouTube Music アクティビティログの保存先フォルダー
+
+# ---------- Options: link status ----------
+BadgeValid = 有効
+BadgeInvalid = 無効
+BadgeNoPlayable = 再生できる曲がありません
+BadgeOffline = 接続なし
+LastSuccessfulCheck = （最終確認成功：{0}）
+BadgeChecking = 確認中...
+NameUnknownYet = リンクの確認後に名前が表示されます。
+PlaylistNotFound = このプレイリストまたはアルバムは存在しないか、非公開です。
+PlaylistNotFoundSignIn = このプレイリストまたはアルバムは存在しないか、非公開です (自分のものなら下でログインしてください)。
+CheckFailed = 現在リンクを確認できません。下のプレーヤーが動作しているか確認してください。
+NoInternetCheck = インターネットに接続されていません。リンクを確認できませんでした。
+Refreshed = 更新しました: リストがプレイリストと一致しました (追加・削除された曲)。再生は次の曲から反映されます。
+CheckedOk = 確認しました: プレイリストは利用できます。
+SavedLoadsLater = 保存しました。クラブの曲リストで YT MUSIC を選ぶと読み込まれます。
+
+# ---------- Options: other states and messages ----------
+WebView2Installed = インストール済み
+WebView2InstalledNote = (バージョン {0}、Windows が最新に保ちます)
+WebView2NotInstalled = 未インストール
+WebView2NotInstalledNote = (YouTube Music の再生に必要)
+InstallStarted = WebView2 をインストール中... 完了したら、もう一度 YT MUSIC を選んでください。
+InstallerMissing = WebView2 の公式ダウンロードページをブラウザーで開いています。
+AccountUnknown = 未確認
+AccountChecking = 確認中...
+AccountWaiting = ログインを待っています...
+AccountLastChecked = （最終確認：{0}）
+AccountSignedIn = ログイン済み
+AccountSignedOut = 未ログイン
+AccountSignedOutNote = (公開プレイリストのみ、広告あり)
+SignedOut = ログアウトしました。
+FolderNotWritable = そのフォルダーには書き込めません。別のフォルダーを選んでください。
+ResetDone = YT Music の設定をリセットしました: オフ、プレイリストなし、ログアウト。
+PausedOffline = インターネット接続がありません。戻るまでゲームの音楽が流れます。
+OfflineBackAvailable = インターネット接続がありません。戻りしだい YT MUSIC を選べます。
+
+# ---------- Link validation ----------
+UrlEmpty = YouTube Music のプレイリストまたはアルバムのリンクを貼り付けてください。
+UrlNotALink = リンクではないようです。
+UrlNotYouTube = YouTube / YouTube Music のリンクのみ使用できます。
+UrlIsSong = これは 1 曲で、プレイリストではありません。プレイリストまたはアルバムのリンクを使ってください。
+UrlNoPlaylist = このリンクはプレイリストやアルバムではありません。
+UrlIsMix = 自動ミックスにはまだ対応していません。プレイリストまたはアルバムを使ってください。
+UrlUnsupportedList = この種類のリストにはまだ対応していません。プレイリストまたはアルバムを使ってください。
+
+# ---------- Why the mod stopped or turned itself off ----------
+TurnedOff = オフにしました
+NoInternetReason = インターネットに接続されていません
+StartFailed = YouTube Music を起動できませんでした: {0}
+LostConnection = プレーヤーとの接続が切れました: {0}
+DiagOptional = YouTube Music が変更されました：{0} は利用できません。ほかは動作します。
+FellBack = YouTube Music が停止しました: {0}
+CookieConsentBlocked = YouTube が Cookie の承諾または拒否を求め、応答できませんでした。もう一度試すには YT MUSIC を選んでください
+IncompatibleGame = Disco YT Music {0} はこのバージョンのゲーム（{1}）に対応していません。ゲームのアップデートによるものと思われます。\nMOD は無効になっており、ゲームは通常どおり動作します。MOD の新しいバージョンを確認してください。
+IncompatibleOk = OK
+StatePaused = 一時停止中
+ShortNoPlayable = 再生できる曲がありません。状況が変われば起動時にオンに戻ります。
+ShortUnavailable = プレイリストを利用できません。戻れば起動時にオンに戻ります。
+ShortKeptClosing = プレーヤーが何度も閉じました。オンにして再試行してください。
+ShortDiag = YouTube Music が変更され、{0} がありません。MOD の新しいバージョンを確認してください。
+OffAuto = 自動的にオフになりました
+NoPlayableReason = プレイリストの曲がどれも再生できません（地域でブロック、削除、または非公開）。
+NoPlayableSongs = 再生できる曲がありません
+PlaylistDidNotLoad = YouTube Music がプレイリストを読み込みませんでした。非公開か、削除された可能性があります。
+PlaylistUnavailableReason = プレイリストまたはアルバムを利用できません (非公開か、削除された可能性があります)。
+BrowserKeptClosing = YouTube Music プレーヤーが続けて何度も閉じられました。
+DiagMissing = YouTube Music のページが変更され、MOD が操作できません（不足：{0}）。
+WebView2Missing = Microsoft Edge WebView2 Runtime がインストールされていません (オプション > YT Music > インストール)。

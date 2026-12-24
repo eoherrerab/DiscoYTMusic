@@ -1,0 +1,115 @@
+# Français
+
+# ---------- Club: category, widget and song list ----------
+Loading = Chargement de YouTube Music...
+Buffering = Mise en mémoire tampon...
+LoadingTracks = Chargement des titres...
+NoPlaylistSet = Choisissez une playlist dans Options > YT Music
+Advertisement = Publicité
+Reconnecting = Reconnexion à YouTube Music ({0}/{1})...
+SigningIn = Connectez-vous dans la fenêtre qui vient de s'ouvrir. Elle se ferme toute seule une fois terminé.
+NoInternet = Pas de connexion Internet
+Retrying = Nouvel essai toutes les 5 secondes...
+OfflineFallbackTitle = Pas de connexion Internet : musique du jeu
+
+# ---------- Options: tab and rows ----------
+RowEnabled = Activé
+On = Oui
+Off = Non
+HeaderPlaylist = Playlist / album
+RowLink = Lien
+RowInfo = Infos
+NameLabel = Nom
+ArtistLabel = Artiste
+AuthorLabel = Auteur
+LinkPlaceholder = Collez le lien d'une playlist ou d'un album music.youtube.com
+RefreshButton = Actualiser
+HeaderPlayer = Lecteur
+InstallButton = Installer
+HeaderAccount = Compte
+RowAccount = Compte YouTube Music
+SignInButton = Se connecter
+SignOutButton = Se déconnecter
+HeaderLog = Journal d'activité
+RowLogEnabled = Enregistrer ce qui est joué sur YouTube Music (CSV)
+RowLogFolder = Dossier
+RowOutputDevice = Périphérique de sortie
+NoOutputDevice = Aucun
+SwitchingAudioDevice = Changement de périphérique audio...
+AudioDeviceUnavailable = Périphérique audio indisponible
+TooltipSong = Titre : {0}
+TooltipArtist = Artiste : {0}
+TooltipDuration = Durée : {0}
+ChangeFolderButton = Changer
+DefaultFolderButton = Par défaut
+LogDefaultFolder = {0} (par défaut)
+PickFolderTitle = Dossier du journal d'activité YouTube Music
+
+# ---------- Options: link status ----------
+BadgeValid = Valide
+BadgeInvalid = Non valide
+BadgeNoPlayable = Aucun morceau lisible
+BadgeOffline = Pas de connexion
+LastSuccessfulCheck = (dernière vérification réussie : {0})
+BadgeChecking = Vérification...
+NameUnknownYet = Le nom apparaît une fois le lien vérifié.
+PlaylistNotFound = Cette playlist ou cet album n'existe pas, ou est privé.
+PlaylistNotFoundSignIn = Cette playlist ou cet album n'existe pas, ou est privé (connectez-vous ci-dessous s'il est à vous).
+CheckFailed = Impossible de vérifier le lien pour le moment. Vérifiez que le lecteur ci-dessous fonctionne.
+NoInternetCheck = Pas de connexion Internet. Le lien n'a pas pu être vérifié.
+Refreshed = Actualisé : la liste correspond à la playlist (titres ajoutés et retirés). La lecture suit à partir du titre suivant.
+CheckedOk = Vérifié : la playlist est disponible.
+SavedLoadsLater = Enregistré. Elle se chargera quand vous choisirez YT MUSIC dans la liste des titres de votre club.
+
+# ---------- Options: other states and messages ----------
+WebView2Installed = Installé
+WebView2InstalledNote = (version {0}, mis à jour par Windows)
+WebView2NotInstalled = Non installé
+WebView2NotInstalledNote = (nécessaire pour YouTube Music)
+InstallStarted = Installation de WebView2... Une fois terminée, choisissez à nouveau YT MUSIC.
+InstallerMissing = Ouverture de la page officielle de téléchargement de WebView2 dans votre navigateur.
+AccountUnknown = Pas encore vérifié
+AccountChecking = Vérification...
+AccountWaiting = En attente de votre connexion...
+AccountLastChecked = (dernière vérification : {0})
+AccountSignedIn = Connecté
+AccountSignedOut = Non connecté
+AccountSignedOutNote = (playlists publiques uniquement, avec publicités)
+SignedOut = Déconnecté.
+FolderNotWritable = Impossible d'écrire dans ce dossier. Choisissez-en un autre.
+ResetDone = Réglages YT Music réinitialisés : désactivé, aucune playlist, déconnecté.
+PausedOffline = Pas de connexion internet. La musique du jeu joue jusqu'à son retour.
+OfflineBackAvailable = Pas de connexion internet. YT MUSIC sera disponible à son retour.
+
+# ---------- Link validation ----------
+UrlEmpty = Collez le lien d'une playlist ou d'un album YouTube Music.
+UrlNotALink = Cela ne ressemble pas à un lien.
+UrlNotYouTube = Seuls les liens YouTube / YouTube Music sont acceptés.
+UrlIsSong = C'est un seul titre, pas une playlist. Utilisez le lien d'une playlist ou d'un album.
+UrlNoPlaylist = Ce lien ne mène pas à une playlist ni à un album.
+UrlIsMix = Les mix automatiques ne sont pas encore pris en charge. Utilisez une playlist ou un album.
+UrlUnsupportedList = Ce type de liste n'est pas encore pris en charge. Utilisez une playlist ou un album.
+
+# ---------- Why the mod stopped or turned itself off ----------
+TurnedOff = désactivé
+NoInternetReason = pas de connexion Internet
+StartFailed = YouTube Music n'a pas pu démarrer : {0}
+LostConnection = Connexion au lecteur perdue : {0}
+DiagOptional = YouTube Music a changé : {0} non disponible. Le reste fonctionne.
+FellBack = YouTube Music s'est arrêté : {0}
+CookieConsentBlocked = YouTube a demandé d'accepter ou de refuser les cookies et il n'a pas été possible de répondre. Choisissez YT MUSIC pour réessayer
+IncompatibleGame = Disco YT Music {0} n'est pas compatible avec cette version du jeu ({1}), sans doute après une mise à jour du jeu.\nLe mod est désactivé et le jeu fonctionne normalement. Cherchez une version plus récente du mod.
+IncompatibleOk = OK
+StatePaused = En pause
+ShortNoPlayable = Aucun morceau n'est lisible. Réactivé au lancement du jeu si cela change.
+ShortUnavailable = La playlist n'est pas disponible. Réactivé au lancement du jeu si elle revient.
+ShortKeptClosing = Le lecteur s'est fermé plusieurs fois. Activez-le pour réessayer.
+ShortDiag = YouTube Music a changé, il manque : {0}. Cherchez une version plus récente du mod.
+OffAuto = Désactivé automatiquement
+NoPlayableReason = Aucun morceau de la playlist ne peut être lu (bloqué dans votre région, supprimé ou privé).
+NoPlayableSongs = Aucun de ses titres ne peut être lu
+PlaylistDidNotLoad = YouTube Music n'a pas chargé la playlist. Elle est peut-être privée ou n'existe plus.
+PlaylistUnavailableReason = La playlist ou l'album n'est pas disponible (privé ou supprimé).
+BrowserKeptClosing = Le lecteur YouTube Music s'est fermé plusieurs fois de suite.
+DiagMissing = YouTube Music a changé sa page et le mod ne peut plus la contrôler (manquant : {0}).
+WebView2Missing = Microsoft Edge WebView2 Runtime n'est pas installé (Options > YT Music > Installer).

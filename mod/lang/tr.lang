@@ -1,0 +1,115 @@
+# Türkçe
+
+# ---------- Club: category, widget and song list ----------
+Loading = YouTube Music yükleniyor...
+Buffering = Arabelleğe alınıyor...
+LoadingTracks = Şarkılar yükleniyor...
+NoPlaylistSet = Seçenekler > YT Music bölümünden bir çalma listesi seçin
+Advertisement = Reklam
+Reconnecting = YouTube Music'e yeniden bağlanılıyor ({0}/{1})...
+SigningIn = Az önce açılan pencerede oturum açın. İşiniz bitince kendiliğinden kapanır.
+NoInternet = İnternet bağlantısı yok
+Retrying = Her 5 saniyede bir yeniden deneniyor...
+OfflineFallbackTitle = İnternet bağlantısı yok: oyunun müziği çalıyor
+
+# ---------- Options: tab and rows ----------
+RowEnabled = Etkin
+On = Açık
+Off = Kapalı
+HeaderPlaylist = Çalma listesi / albüm
+RowLink = Bağlantı
+RowInfo = Bilgi
+NameLabel = Ad
+ArtistLabel = Sanatçı
+AuthorLabel = Oluşturan
+LinkPlaceholder = music.youtube.com çalma listesi veya albüm bağlantısını yapıştırın
+RefreshButton = Yenile
+HeaderPlayer = Oynatıcı
+InstallButton = Yükle
+HeaderAccount = Hesap
+RowAccount = YouTube Music hesabı
+SignInButton = Oturum aç
+SignOutButton = Oturumu kapat
+HeaderLog = Etkinlik günlüğü
+RowLogEnabled = YouTube Music'te çalınanların günlüğünü kaydet (CSV)
+RowLogFolder = Klasör
+RowOutputDevice = Çıkış aygıtı
+NoOutputDevice = Yok
+SwitchingAudioDevice = Ses aygıtı değiştiriliyor...
+AudioDeviceUnavailable = Ses aygıtı kullanılamıyor
+TooltipSong = Şarkı: {0}
+TooltipArtist = Sanatçı: {0}
+TooltipDuration = Süre: {0}
+ChangeFolderButton = Değiştir
+DefaultFolderButton = Varsayılan
+LogDefaultFolder = {0} (varsayılan)
+PickFolderTitle = YouTube Music etkinlik günlüğü klasörü
+
+# ---------- Options: link status ----------
+BadgeValid = Geçerli
+BadgeInvalid = Geçersiz
+BadgeNoPlayable = Çalınabilir şarkı yok
+BadgeOffline = Bağlantı yok
+LastSuccessfulCheck = (son başarılı kontrol: {0})
+BadgeChecking = Kontrol ediliyor...
+NameUnknownYet = Ad, bağlantı kontrol edilince görünür.
+PlaylistNotFound = Bu çalma listesi veya albüm yok ya da gizli.
+PlaylistNotFoundSignIn = Bu çalma listesi veya albüm yok ya da gizli (sizinse aşağıdan oturum açın).
+CheckFailed = Bağlantı şu anda kontrol edilemiyor. Aşağıdaki oynatıcının çalıştığından emin olun.
+NoInternetCheck = İnternet bağlantısı yok. Bağlantı kontrol edilemedi.
+Refreshed = Yenilendi: liste artık çalma listesiyle aynı (eklenen ve kaldırılan şarkılar). Çalma bir sonraki şarkıdan itibaren güncellenir.
+CheckedOk = Kontrol edildi: çalma listesi kullanılabilir.
+SavedLoadsLater = Kaydedildi. Kulübünüzün şarkı listesinde YT MUSIC'i seçtiğinizde yüklenecek.
+
+# ---------- Options: other states and messages ----------
+WebView2Installed = Yüklü
+WebView2InstalledNote = (sürüm {0}, Windows tarafından güncel tutulur)
+WebView2NotInstalled = Yüklü değil
+WebView2NotInstalledNote = (YouTube Music için gerekli)
+InstallStarted = WebView2 yükleniyor... Bitince YT MUSIC'i yeniden seçin.
+InstallerMissing = WebView2'nin resmi indirme sayfası tarayıcınızda açılıyor.
+AccountUnknown = Henüz kontrol edilmedi
+AccountChecking = Kontrol ediliyor...
+AccountWaiting = Oturum açmanız bekleniyor...
+AccountLastChecked = (son kontrol: {0})
+AccountSignedIn = Oturum açık
+AccountSignedOut = Oturum açık değil
+AccountSignedOutNote = (yalnızca herkese açık listeler, reklamlı)
+SignedOut = Oturum kapatıldı.
+FolderNotWritable = Bu klasöre yazılamıyor. Başka bir klasör seçin.
+ResetDone = YT Music ayarları sıfırlandı: kapalı, çalma listesi yok, oturum kapalı.
+PausedOffline = İnternet bağlantısı yok. Geri gelene kadar oyunun müziği çalar.
+OfflineBackAvailable = İnternet bağlantısı yok. Geri gelince YT MUSIC seçilebilir.
+
+# ---------- Link validation ----------
+UrlEmpty = Bir YouTube Music çalma listesi veya albüm bağlantısı yapıştırın.
+UrlNotALink = Bu bir bağlantıya benzemiyor.
+UrlNotYouTube = Yalnızca YouTube / YouTube Music bağlantıları desteklenir.
+UrlIsSong = Bu tek bir şarkı, çalma listesi değil. Bir çalma listesi veya albüm bağlantısı kullanın.
+UrlNoPlaylist = Bu bağlantı bir çalma listesine veya albüme gitmiyor.
+UrlIsMix = Otomatik mix'ler henüz desteklenmiyor. Bir çalma listesi veya albüm kullanın.
+UrlUnsupportedList = Bu liste türü henüz desteklenmiyor. Bir çalma listesi veya albüm kullanın.
+
+# ---------- Why the mod stopped or turned itself off ----------
+TurnedOff = kapatıldı
+NoInternetReason = internet bağlantısı yok
+StartFailed = YouTube Music başlatılamadı: {0}
+LostConnection = Oynatıcıyla bağlantı koptu: {0}
+DiagOptional = YouTube Music değişti: {0} kullanılamıyor. Gerisi çalışıyor.
+FellBack = YouTube Music durdu: {0}
+CookieConsentBlocked = YouTube çerezleri kabul etmeyi veya reddetmeyi istedi ve yanıtlanamadı. Yeniden denemek için YT MUSIC'i seç
+IncompatibleGame = Disco YT Music {0}, oyunun bu sürümüyle ({1}) uyumlu değil; muhtemelen bir oyun güncellemesinden sonra.\nMod kapalı ve oyun her zamanki gibi çalışıyor. Modun daha yeni bir sürümünü arayın.
+IncompatibleOk = Tamam
+StatePaused = Duraklatıldı
+ShortNoPlayable = Hiçbir şarkı çalınamıyor. Bu değişirse oyun açılırken yeniden açılır.
+ShortUnavailable = Çalma listesi kullanılamıyor. Geri gelirse oyun açılırken yeniden açılır.
+ShortKeptClosing = Oynatıcı birkaç kez kapandı. Yeniden denemek için aç.
+ShortDiag = YouTube Music değişti, eksik: {0}. Modun daha yeni bir sürümünü ara.
+OffAuto = Kendi kendine kapandı
+NoPlayableReason = Çalma listesindeki hiçbir şarkı çalınamıyor (bölgende engelli, kaldırılmış veya gizli).
+NoPlayableSongs = Şarkılarının hiçbiri çalınamıyor
+PlaylistDidNotLoad = YouTube Music çalma listesini yüklemedi. Gizli olabilir veya artık mevcut olmayabilir.
+PlaylistUnavailableReason = Çalma listesi veya albüm kullanılamıyor (gizli olabilir veya artık mevcut değil).
+BrowserKeptClosing = YouTube Music oynatıcısı art arda birkaç kez kapandı.
+DiagMissing = YouTube Music sayfasını değiştirdi ve mod onu kontrol edemiyor (eksik: {0}).
+WebView2Missing = Microsoft Edge WebView2 Runtime yüklü değil (Seçenekler > YT Music > Yükle).
