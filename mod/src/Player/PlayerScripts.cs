@@ -260,7 +260,11 @@ namespace DiscoYTMusic
     if (window.__dymCap) return true;
     const v = document.querySelector('video');
     if (!v || !window.chrome || !chrome.webview) return false;
-    const ctx = new AudioContext({ sampleRate: 48000 });
+    // No output device: the page renders its audio for the capture only, timed by the renderer, not by a muted
+    // (and on some versions slow) output stream; nothing of it reaches Windows' mixer. Else the default device.
+    let ctx;
+    try { ctx = new AudioContext({ sampleRate: 48000, sinkId: { type: 'none' } }); }
+    catch (e) { ctx = new AudioContext({ sampleRate: 48000 }); }
     const src = ctx.createMediaElementSource(v);
     const silent = ctx.createGain();
     silent.gain.value = 0;
@@ -348,7 +352,8 @@ namespace DiscoYTMusic
 
         /// <summary>Which audio capture is running (worklet / scriptprocessor), and why the worklet failed if it did.</summary>
         internal const string CaptureModeJs = @"(window.__dymCap ? window.__dymCap.mode + (window.__dymCap.error ? ' (' + window.__dymCap.error + ')' : '')
-  + ', via ' + (window.__dymCap.route || 'page') : 'none')";
+  + ', via ' + (window.__dymCap.route || 'page')
+  + ', output ' + (window.__dymCap.ctx.sinkId && window.__dymCap.ctx.sinkId.type === 'none' ? 'none' : 'device') : 'none')";
 
         /// <summary>Shared helpers (window.__dym) that read songs out of YouTube Music's list data.</summary>
         internal const string TrackHelpersJs = @"

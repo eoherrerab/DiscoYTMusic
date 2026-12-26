@@ -71,6 +71,11 @@ host/                    DiscoYTMusicHost.exe: WinForms + WebView2, hosts the hi
   account, ads included; the mod only captures the page's sound and presses its buttons.
 - **The game's sound.** The captured audio is played from the game's own process, so Windows, the game's volumes
   and Discord's per-application capture all treat it as the game's.
+- **No output device for the page.** The page's AudioContext is made with `sinkId: { type: 'none' }`: it renders
+  for the capture only, timed by the renderer, and opens no audio stream in Windows (nothing in the volume mixer).
+  With a normal, muted output instead, WebView2 159 times the page's audio by its muted stream, which ran 0.5–1.6 %
+  slow: the buffer ran dry about once a minute. The tab stays muted as a fallback, and an older runtime without
+  `sinkId` gets the default device.
 - **Vanilla look.** Every row, button, tooltip and notice is built from the game's own UI objects, not drawn by the
   mod.
 - **Safe on game updates.** At start the mod checks that every game type, field and method it uses still exists
@@ -104,7 +109,7 @@ BEPINEX=/path/to/BepInEx_win_x64 WEBVIEW2=/path/to/webview2-dlls sh release.sh
 ```
 
 - `BEPINEX`: an extracted BepInEx 5 x64 release (`winhttp.dll`, `doorstop_config.ini`, `.doorstop_version`,
-  `changelog.txt`, `BepInEx/core`). 1.0.0 ships BepInEx 5.4.23.6.
+  `changelog.txt`, `BepInEx/core`). The releases ship BepInEx 5.4.23.6.
 - `WEBVIEW2`: `Microsoft.Web.WebView2.Core.dll`, `Microsoft.Web.WebView2.WinForms.dll` and the x64
   `WebView2Loader.dll` from the WebView2 SDK NuGet package, with its `LICENSE.txt`.
 

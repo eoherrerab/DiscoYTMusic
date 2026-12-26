@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Fixed: short cuts in the music about once a minute, at about the same point of each song, since the WebView2
+  Runtime 159 update. The hidden browser's audio ran 0.5–1.6 % slow; it now keeps exact time, with any output
+  device.
+
 ## 1.0.0
 
 First public release, for Disco Simulator 0.95.

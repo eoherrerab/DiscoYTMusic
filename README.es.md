@@ -34,8 +34,8 @@ Hay dos archivos:
 
 | Archivo | Para |
 |---|---|
-| `DiscoYTMusic-1.0.0-with-BepInEx.zip` | Nunca has instalado mods en Disco Simulator. Incluye BepInEx 5, el cargador de mods. |
-| `DiscoYTMusic-1.0.0.zip` | Ya tienes BepInEx 5 (x64) en el juego. Solo el mod. |
+| `DiscoYTMusic-<versión>-with-BepInEx.zip` | Nunca has instalado mods en Disco Simulator. Incluye BepInEx 5, el cargador de mods. |
+| `DiscoYTMusic-<versión>.zip` | Ya tienes BepInEx 5 (x64) en el juego. Solo el mod. |
 
 1. En Steam, clic derecho en **Disco Simulator** > **Administrar** > **Ver archivos locales**. Se abre la carpeta del
    juego (la que tiene `Disco Simulator.exe`).

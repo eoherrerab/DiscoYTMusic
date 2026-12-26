@@ -32,8 +32,8 @@ are two files:
 
 | File | For |
 |---|---|
-| `DiscoYTMusic-1.0.0-with-BepInEx.zip` | You have never installed mods in Disco Simulator. It includes BepInEx 5, the mod loader. |
-| `DiscoYTMusic-1.0.0.zip` | You already have BepInEx 5 (x64) in the game. Only the mod. |
+| `DiscoYTMusic-<version>-with-BepInEx.zip` | You have never installed mods in Disco Simulator. It includes BepInEx 5, the mod loader. |
+| `DiscoYTMusic-<version>.zip` | You already have BepInEx 5 (x64) in the game. Only the mod. |
 
 1. In Steam, right-click **Disco Simulator** > **Manage** > **Browse local files**. This opens the game's folder
    (the one with `Disco Simulator.exe`).
